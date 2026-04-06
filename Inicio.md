@@ -1,35 +1,34 @@
+## Getting Started
 
-## Inicio
+### Introduction
 
-### Introducción
+This repository corresponds to the **frontend** of EcoTurismoRisaralda. It is built with **React** using **Vite** as the development toolchain and bundler. It consumes the Laravel backend REST API to display Risaralda's ecotourism information in a visual and interactive manner.
 
-Este repositorio corresponde al **frontend** de EcoTurismoRisaralda. Está construido con **React** usando **Vite** como herramienta de desarrollo y bundler. Consume la API REST del backend Laravel para mostrar la información ecoturística de Risaralda de manera visual e interactiva.
+### Overview
 
-### Descripción general
+The frontend is responsible for:
 
-El frontend se encarga de:
+- Rendering the platform's visual interface to the user.
+- Managing page navigation via React Router.
+- Consuming backend REST API endpoints.
+- Managing user authentication state (token, role, session).
+- Displaying locations, accommodations, reviews, favorites, and an interactive map.
 
-- Presentar la interfaz visual de la plataforma al usuario.
-- Gestionar la navegación entre páginas mediante React Router.
-- Consumir los endpoints de la API REST del backend.
-- Manejar el estado de autenticación del usuario (token, rol, sesión).
-- Mostrar lugares, hospedajes, reseñas, favoritos y mapa interactivo.
+### General Objective
 
-### Objetivo general
+To provide a clear, accessible, and intuitive web interface that allows tourists to explore ecotourism offerings in Risaralda, and administrators to manage the system's content.
 
-Proveer una interfaz web clara, accesible e intuitiva que permita a los turistas explorar la oferta ecoturística de Risaralda y a los administradores gestionar el contenido del sistema.
+### Specific Objectives
 
-### Objetivos específicos
+- Implement application navigation and routing using React Router.
+- Consume the backend REST API via Axios or Fetch.
+- Manage authentication state and protect private routes.
+- Display an interactive map showing the location of places and accommodations.
+- Ensure a clear user experience across all system workflows.
 
-- Implementar la navegación y enrutamiento de la aplicación con React Router.
-- Consumir la API REST del backend mediante Axios o Fetch.
-- Gestionar el estado de autenticación y proteger rutas privadas.
-- Mostrar un mapa interactivo con la ubicación de lugares y hospedajes.
-- Garantizar una experiencia de usuario clara en todos los flujos del sistema.
+### Project Status
 
-### Estado del proyecto
-
-El frontend se encuentra **desplegado y en funcionamiento** en producción:
+The frontend is **deployed and running** in production:
 
 > [https://ecoturismorisaralda.alejandrobravo.xyz](https://ecoturismorisaralda.alejandrobravo.xyz)
 
