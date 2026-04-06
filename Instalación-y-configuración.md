@@ -1,39 +1,39 @@
-## Instalación y configuración
+## Installation and Configuration
 
-> Esta guía es para ejecución **local** en ambiente de desarrollo. El proyecto ya se encuentra desplegado en producción.
+> This guide is for **local** execution in a development environment. The project is already deployed in production.
 
-### Requisitos previos
+### Prerequisites
 
-| Herramienta | Versión recomendada |
-|-------------|---------------------|
+| Tool | Recommended Version |
+|------|---------------------|
 | Node.js | >= 18.x |
 | npm | >= 9.x |
 
-> El backend debe estar corriendo antes de iniciar el frontend. Consulte el repositorio del backend para su configuración.
+> The backend must be running before starting the frontend. Refer to the backend repository for its setup instructions.
 
-### 1. Clonar el repositorio
+### 1. Clone the Repository
 
 ```bash
 git clone <https://github.com/AlejandroBravoDev/ecoTurismoFrontend.git>
 cd ecoturismorisaralda-frontend
 ```
 
-### 2. Configuración del Frontend (React)
+### 2. Frontend Setup (React)
 
-#### 2.1 Instalar dependencias
+#### 2.1 Install Dependencies
 
 ```bash
 npm install
 ```
 
-> - `npm install` solo se ejecuta:
-> - La primera vez que se clona el proyecto.
-> - Cuando se eliminan las carpetas `node_modules`.
-> - Cuando se agregan nuevas dependencias.
+> - `npm install` should only be run:
+> - The first time the project is cloned.
+> - When the `node_modules` folder is deleted.
+> - When new dependencies are added.
 
-#### 3.2 Configurar el entorno
+#### 3.2 Configure the Environment
 
-Copie el archivo de ejemplo y configúrelo con la URL del backend:
+Copy the example file and configure it with the backend URL:
 
 ```bash
 cp .env.example .env
@@ -43,18 +43,18 @@ cp .env.example .env
 VITE_API_URL=http://localhost:8000/api
 ```
 
-#### 3.3 Iniciar el servidor frontend
+#### 3.3 Start the Frontend Server
 
 ```bash
 npm run dev
 ```
 
-Frontend disponible en: `http://localhost:5173`
+Frontend available at: `http://localhost:5173`
 
-### 4. Flujo de ejecución correcto
+### 4. Correct Execution Flow
 
 ```
-Terminal 1 — Backend (debe estar activo primero)
+Terminal 1 — Backend (must be running first)
 ────────────────────────────────────────────────
 cd ecoturismorisaralda-backend
 php artisan serve → http://localhost:8000
@@ -65,10 +65,12 @@ cd ecoturismorisaralda-frontend
 npm run dev → http://localhost:5173
 ```
 
-Abra `http://localhost:5173` en su navegador.
+Open `http://localhost:5173` in your browser.
 
-### 5. Consideraciones importantes
+### 5. Important Considerations
 
-- El backend debe estar activo para que el frontend funcione correctamente.
-- Si hay errores de conexión con la API, verifique que `VITE_API_URL` apunta a la URL correcta del backend.
-- Si hay errores de dependencias, ejecute `npm install` nuevamente.
+- The backend must be active for the frontend to function correctly.
+- If there are API connection errors, verify that `VITE_API_URL` points to the correct backend URL.
+- If there are dependency errors, run `npm install` again.
+
+---
