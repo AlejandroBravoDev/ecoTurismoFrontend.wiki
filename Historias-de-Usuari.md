@@ -1,85 +1,85 @@
-## Historias de Usuario
+## User Stories
 
-### Índice general
+### General Index
 
-| ID | Historia de Usuario | Responsable |
-|----|---------------------|-------------|
-| [HU-01](#hu-01---registro-de-usuario) | Como turista quiero registrarme en la plataforma para acceder a las funcionalidades del sistema. | Valentina Hernández Restrepo |
-| [HU-02](#hu-02---inicio-de-sesión) | Como turista quiero iniciar sesión para acceder a mi cuenta de forma segura. | Valentina Hernández Restrepo |
-| [HU-03](#hu-03---consultar-lugares-ecoturísticos) | Como turista quiero consultar los lugares ecoturísticos disponibles para conocer opciones de turismo sostenible en Risaralda. | Camilo Marín Zapata |
-| [HU-04](#hu-04---consultar-hospedajes-ecoturísticos) | Como turista quiero consultar hospedajes ecoturísticos para planear mi estadía de manera responsable. | Camilo Marín Zapata |
-| [HU-05](#hu-05---filtrar-por-municipio) | Como turista quiero filtrar los lugares y actividades por municipio para encontrar opciones específicas dentro de Risaralda. | Camilo Marín Zapata |
-| [HU-06](#hu-06---ver-detalle-de-lugar-u-hospedaje) | Como turista quiero ver información detallada de cada lugar u hospedaje para tomar mejores decisiones. | Camilo Marín Zapata |
-| [HU-07](#hu-07---ver-y-editar-perfil) | Como turista quiero ver y editar mi perfil para mantener mi información personal actualizada. | Camilo Marín Zapata |
-| [HU-08](#hu-08---comentarios-y-reseñas) | Como turista quiero dejar comentarios y reseñas en los lugares y hospedajes que visité para compartir mi experiencia. | Valentina Hernández Restrepo |
-| [HU-09](#hu-09---favoritos) | Como turista quiero guardar lugares en mis favoritos para acceder a ellos fácilmente después. | Valentina Hernández Restrepo |
-| [HU-10](#hu-10---mapa-interactivo) | Como turista quiero ver los lugares y hospedajes en un mapa interactivo para ubicarlos fácilmente dentro de Risaralda. | Valentina Hernández Restrepo |
-| [HU-11](#hu-11---cerrar-sesión) | Como turista quiero cerrar sesión para proteger mi información personal. | Valentina Hernández Restrepo |
-| [HU-12](#hu-12---inicio-de-sesión-administrador) | Como administrador quiero iniciar sesión para gestionar la plataforma de forma segura. | Alejandro Bravo |
-| [HU-13](#hu-13---gestión-de-usuarios) | Como administrador quiero administrar los usuarios del sistema para controlar el acceso a la plataforma. | Alejandro Bravo |
-| [HU-14](#hu-14---registrar-lugares-ecoturísticos) | Como administrador quiero registrar nuevos lugares ecoturísticos para ampliar la oferta turística. | Alejandro Bravo |
-| [HU-15](#hu-15---editareliminar-lugares-ecoturísticos) | Como administrador quiero editar o eliminar lugares ecoturísticos para mantener la información actualizada. | Alejandro Bravo |
-| [HU-16](#hu-16---gestión-de-hospedajes) | Como administrador quiero registrar, editar y eliminar hospedajes ecoturísticos para ofrecer información confiable a los usuarios. | Alejandro Bravo |
-| [HU-17](#hu-17---administración-general-del-contenido) | Como administrador quiero administrar todo el contenido del sistema para mantener la plataforma organizada y actualizada. | Alejandro Bravo |
+| ID | User Story | Assignee |
+|----|------------|----------|
+| [HU-01](#hu-01---user-registration) | As a tourist, I want to register on the platform to access the system's features. | Valentina Hernández Restrepo |
+| [HU-02](#hu-02---login) | As a tourist, I want to log in to access my account securely. | Valentina Hernández Restrepo |
+| [HU-03](#hu-03---browse-ecotourism-locations) | As a tourist, I want to browse available ecotourism locations to discover sustainable tourism options in Risaralda. | Camilo Marín Zapata |
+| [HU-04](#hu-04---browse-ecotourism-accommodations) | As a tourist, I want to browse ecotourism accommodations to plan my stay responsibly. | Camilo Marín Zapata |
+| [HU-05](#hu-05---filter-by-municipality) | As a tourist, I want to filter locations and activities by municipality to find specific options within Risaralda. | Camilo Marín Zapata |
+| [HU-06](#hu-06---view-location-or-accommodation-detail) | As a tourist, I want to view detailed information about each location or accommodation to make better decisions. | Camilo Marín Zapata |
+| [HU-07](#hu-07---view-and-edit-profile) | As a tourist, I want to view and edit my profile to keep my personal information up to date. | Camilo Marín Zapata |
+| [HU-08](#hu-08---comments-and-reviews) | As a tourist, I want to leave comments and reviews on locations and accommodations I visited to share my experience. | Valentina Hernández Restrepo |
+| [HU-09](#hu-09---favorites) | As a tourist, I want to save locations to my favorites to easily access them later. | Valentina Hernández Restrepo |
+| [HU-10](#hu-10---interactive-map) | As a tourist, I want to see locations and accommodations on an interactive map to easily find them within Risaralda. | Valentina Hernández Restrepo |
+| [HU-11](#hu-11---logout) | As a tourist, I want to log out to protect my personal information. | Valentina Hernández Restrepo |
+| [HU-12](#hu-12---administrator-login) | As an administrator, I want to log in to manage the platform securely. | Alejandro Bravo |
+| [HU-13](#hu-13---user-management) | As an administrator, I want to manage system users to control platform access. | Alejandro Bravo |
+| [HU-14](#hu-14---register-ecotourism-locations) | As an administrator, I want to register new ecotourism locations to expand the platform's tourism catalog. | Alejandro Bravo |
+| [HU-15](#hu-15---editdelete-ecotourism-locations) | As an administrator, I want to edit or delete ecotourism locations to keep information up to date. | Alejandro Bravo |
+| [HU-16](#hu-16---accommodation-management) | As an administrator, I want to register, edit, and delete ecotourism accommodations to provide reliable information to users. | Alejandro Bravo |
+| [HU-17](#hu-17---general-content-administration) | As an administrator, I want to manage all system content to keep the platform organized and current. | Alejandro Bravo |
 
 ---
 
 ## Valentina Hernández Restrepo
 
-> Responsable de autenticación de usuario y funcionalidades de interacción: registro, sesión, comentarios, favoritos, mapa interactivo y cierre de sesión.
+> Responsible for user authentication and interaction features: registration, login, comments, favorites, interactive map, and logout.
 
 ---
 
-### HU-01 - Registro de usuario
+### HU-01 - User Registration
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-01 |
-| **Rol** | Usuario |
-| **Responsable** | Valentina Hernández Restrepo |
-| **Prioridad** | Alta |
+| **Role** | User |
+| **Assignee** | Valentina Hernández Restrepo |
+| **Priority** | High |
 
-**Historia:**
-> Como turista quiero registrarme en la plataforma para acceder a las funcionalidades del sistema.
+**Story:**
+> As a tourist, I want to register on the platform to access the system's features.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario no está registrado en el sistema,
-- **Cuando** ingresa sus datos personales correctamente (nombre, correo, contraseña),
-- **Entonces** el sistema crea su cuenta y le permite acceder a la plataforma.
+- **Given** that the user is not registered in the system,
+- **When** they correctly enter their personal data (name, email, password),
+- **Then** the system creates their account and allows them to access the platform.
 
-**Criterios adicionales:**
-- El sistema valida que el correo no esté ya registrado.
-- La contraseña debe cumplir con los requisitos mínimos de seguridad.
-- Tras el registro exitoso, el usuario es redirigido al inicio de la plataforma.
+**Additional Criteria:**
+- The system validates that the email is not already registered.
+- The password must meet minimum security requirements.
+- After successful registration, the user is redirected to the platform's home page.
 
 **Mockup:**
 
-<img width="730" height="557" alt="registro" src="https://github.com/user-attachments/assets/302e5055-be57-4a1c-937a-4b8c6afd3b73" />
+<img width="730" height="557" alt="registration" src="https://github.com/user-attachments/assets/302e5055-be57-4a1c-937a-4b8c6afd3b73" />
 
 ---
 
-### HU-02 - Inicio de sesión
+### HU-02 - Login
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-02 |
-| **Rol** | Usuario |
-| **Responsable** | Valentina Hernández Restrepo |
-| **Prioridad** | Alta |
+| **Role** | User |
+| **Assignee** | Valentina Hernández Restrepo |
+| **Priority** | High |
 
-**Historia:**
-> Como turista quiero iniciar sesión para acceder a mi cuenta de forma segura.
+**Story:**
+> As a tourist, I want to log in to access my account securely.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está registrado en el sistema,
-- **Cuando** ingresa credenciales válidas (correo y contraseña),
-- **Entonces** accede al sistema con su cuenta.
+- **Given** that the user is registered in the system,
+- **When** they enter valid credentials (email and password),
+- **Then** they gain access to the system with their account.
 
-**Criterios adicionales:**
-- Si las credenciales son incorrectas, el sistema muestra un mensaje de error.
-- El sistema mantiene la sesión activa hasta que el usuario decida cerrarla.
+**Additional Criteria:**
+- If the credentials are incorrect, the system displays an error message.
+- The system keeps the session active until the user decides to log out.
 
 **Mockup:**
 
@@ -87,438 +87,440 @@
 
 ---
 
-### HU-08 - Comentarios y reseñas
+### HU-08 - Comments and Reviews
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-08 |
-| **Rol** | Usuario |
-| **Responsable** | Valentina Hernández Restrepo |
-| **Prioridad** | Media |
+| **Role** | User |
+| **Assignee** | Valentina Hernández Restrepo |
+| **Priority** | Medium |
 
-**Historia:**
-> Como turista quiero dejar comentarios y reseñas en los lugares y hospedajes que visité para compartir mi experiencia con otros usuarios.
+**Story:**
+> As a tourist, I want to leave comments and reviews on locations and accommodations I visited to share my experience with other users.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está autenticado en el sistema,
-- **Cuando** ingresa a la página de un lugar u hospedaje y envía su comentario,
-- **Entonces** el sistema guarda y muestra la reseña públicamente.
+- **Given** that the user is authenticated in the system,
+- **When** they navigate to a location or accommodation page and submit their comment,
+- **Then** the system saves and publicly displays the review.
 
-**Criterios adicionales:**
-- Solo los usuarios autenticados pueden publicar comentarios.
-- El usuario puede ver sus propias reseñas en su perfil.
-- Los comentarios se muestran ordenados por fecha de publicación.
+**Additional Criteria:**
+- Only authenticated users can post comments.
+- The user can view their own reviews on their profile.
+- Comments are displayed sorted by publication date.
 
 **Mockup:**
 
-<img width="557" height="730" alt="comentarios" src="https://github.com/user-attachments/assets/280279d7-2f48-41c2-9d51-07146223087a" />
+<img width="557" height="730" alt="comments" src="https://github.com/user-attachments/assets/280279d7-2f48-41c2-9d51-07146223087a" />
 
 ---
 
-### HU-09 - Favoritos
+### HU-09 - Favorites
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-09 |
-| **Rol** | Usuario |
-| **Responsable** | Valentina Hernández Restrepo |
-| **Prioridad** | Media |
+| **Role** | User |
+| **Assignee** | Valentina Hernández Restrepo |
+| **Priority** | Medium |
 
-**Historia:**
-> Como turista quiero guardar lugares en mis favoritos para acceder a ellos fácilmente después.
+**Story:**
+> As a tourist, I want to save locations to my favorites to easily access them later.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está autenticado,
-- **Cuando** marca un lugar o hospedaje como favorito,
-- **Entonces** el sistema lo agrega a su lista personal de favoritos.
+- **Given** that the user is authenticated,
+- **When** they mark a location or accommodation as a favorite,
+- **Then** the system adds it to their personal favorites list.
 
-**Criterios adicionales:**
-- El usuario puede ver todos sus favoritos en una sección dedicada.
-- El usuario puede eliminar un lugar de sus favoritos en cualquier momento.
-- El indicador de favorito (ícono) refleja el estado actual en tiempo real.
+**Additional Criteria:**
+- The user can view all their favorites in a dedicated section.
+- The user can remove a location from their favorites at any time.
+- The favorites indicator (icon) reflects the current state in real time.
 
 **Mockup:**
 
-<img width="730" height="563" alt="favoritos" src="https://github.com/user-attachments/assets/d09987b3-82cf-45d0-ae7f-b2787811a25c" />
+<img width="730" height="563" alt="favorites" src="https://github.com/user-attachments/assets/d09987b3-82cf-45d0-ae7f-b2787811a25c" />
 
 ---
 
-### HU-10 - Mapa interactivo
+### HU-10 - Interactive Map
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-10 |
-| **Rol** | Usuario |
-| **Responsable** | Valentina Hernández Restrepo |
-| **Prioridad** | Media |
+| **Role** | User |
+| **Assignee** | Valentina Hernández Restrepo |
+| **Priority** | Medium |
 
-**Historia:**
-> Como turista quiero ver los lugares y hospedajes en un mapa interactivo para ubicarlos fácilmente dentro de Risaralda.
+**Story:**
+> As a tourist, I want to see locations and accommodations on an interactive map to easily find them within Risaralda.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está en la plataforma,
-- **Cuando** accede a la sección del mapa,
-- **Entonces** visualiza los lugares y hospedajes ecoturísticos marcados geográficamente sobre el mapa de Risaralda.
+- **Given** that the user is on the platform,
+- **When** they navigate to the map section,
+- **Then** they see ecotourism locations and accommodations geographically marked on the Risaralda map.
 
-**Criterios adicionales:**
-- Al hacer clic en un marcador del mapa, el sistema muestra la información básica del lugar u hospedaje.
-- El mapa permite hacer zoom y desplazarse libremente.
-- La información del mapa es accesible sin necesidad de iniciar sesión.
+**Additional Criteria:**
+- Clicking a map marker displays basic information about the location or accommodation.
+- The map supports zoom and free panning.
+- Map information is accessible without logging in.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-11 - Cerrar sesión
+### HU-11 - Logout
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-11 |
-| **Rol** | Usuario |
-| **Responsable** | Valentina Hernández Restrepo |
-| **Prioridad** | Alta |
+| **Role** | User |
+| **Assignee** | Valentina Hernández Restrepo |
+| **Priority** | High |
 
-**Historia:**
-> Como turista quiero cerrar sesión para proteger mi información personal.
+**Story:**
+> As a tourist, I want to log out to protect my personal information.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario ha iniciado sesión,
-- **Cuando** selecciona la opción de cerrar sesión,
-- **Entonces** el sistema finaliza la sesión y redirige al usuario a la página de inicio.
+- **Given** that the user is logged in,
+- **When** they select the logout option,
+- **Then** the system terminates the session and redirects the user to the home page.
 
-**Criterios adicionales:**
-- Al cerrar sesión, el token de autenticación es invalidado en el backend.
-- El usuario no puede acceder a rutas protegidas tras cerrar sesión.
+**Additional Criteria:**
+- Upon logout, the authentication token is invalidated on the backend.
+- The user cannot access protected routes after logging out.
 
 **Mockup:**
 
-<img width="775" height="120" alt="cerrar sesion" src="https://github.com/user-attachments/assets/1ce4dfe7-6cd0-4fd1-870f-f7f5b6393143" />
+<img width="775" height="120" alt="logout" src="https://github.com/user-attachments/assets/1ce4dfe7-6cd0-4fd1-870f-f7f5b6393143" />
 
 ---
 
 ## Camilo Marín Zapata
 
-> Responsable de toda la exploración y visualización de contenido: lugares, hospedajes, filtros, detalle y perfil de usuario.
+> Responsible for all content exploration and visualization: locations, accommodations, filters, detail views, and user profile.
 
 ---
 
-### HU-03 - Consultar lugares ecoturísticos
+### HU-03 - Browse Ecotourism Locations
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-03 |
-| **Rol** | Usuario |
-| **Responsable** | Camilo Marín Zapata |
-| **Prioridad** | Alta |
+| **Role** | User |
+| **Assignee** | Camilo Marín Zapata |
+| **Priority** | High |
 
-**Historia:**
-> Como turista quiero consultar los lugares ecoturísticos disponibles para conocer opciones de turismo sostenible en Risaralda.
+**Story:**
+> As a tourist, I want to browse available ecotourism locations to discover sustainable tourism options in Risaralda.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está en la plataforma,
-- **Cuando** accede a la sección de lugares,
-- **Entonces** visualiza el listado completo de lugares ecoturísticos disponibles.
+- **Given** that the user is on the platform,
+- **When** they navigate to the locations section,
+- **Then** they see the full listing of available ecotourism locations.
 
-**Criterios adicionales:**
-- Los lugares se muestran con nombre, imagen principal y municipio.
-- La información es accesible sin necesidad de iniciar sesión.
+**Additional Criteria:**
+- Locations are displayed with their name, main image, and municipality.
+- The information is accessible without logging in.
 
 **Mockup:**
 
-<img width="720" height="704" alt="lista de lugares" src="https://github.com/user-attachments/assets/059e0963-1c12-4d1b-a057-626530e408b1" />
+<img width="720" height="704" alt="locations list" src="https://github.com/user-attachments/assets/059e0963-1c12-4d1b-a057-626530e408b1" />
 
 ---
 
-### HU-04 - Consultar hospedajes ecoturísticos
+### HU-04 - Browse Ecotourism Accommodations
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-04 |
-| **Rol** | Usuario |
-| **Responsable** | Camilo Marín Zapata |
-| **Prioridad** | Alta |
+| **Role** | User |
+| **Assignee** | Camilo Marín Zapata |
+| **Priority** | High |
 
-**Historia:**
-> Como turista quiero consultar hospedajes ecoturísticos para planear mi estadía de manera responsable.
+**Story:**
+> As a tourist, I want to browse ecotourism accommodations to plan my stay responsibly.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario navega en la plataforma,
-- **Cuando** accede a la sección de hospedajes,
-- **Entonces** visualiza las opciones de hospedaje ecoturístico disponibles.
+- **Given** that the user is browsing the platform,
+- **When** they navigate to the accommodations section,
+- **Then** they see the available ecotourism accommodation options.
 
-**Criterios adicionales:**
-- Cada hospedaje muestra nombre, ubicación e imagen representativa.
-- La información es accesible sin necesidad de iniciar sesión.
+**Additional Criteria:**
+- Each accommodation displays its name, location, and a representative image.
+- The information is accessible without logging in.
 
 **Mockup:**
 
-<img width="720" height="704" alt="lista de hospedajes" src="https://github.com/user-attachments/assets/059e0963-1c12-4d1b-a057-626530e408b1" />
+<img width="720" height="704" alt="accommodations list" src="https://github.com/user-attachments/assets/059e0963-1c12-4d1b-a057-626530e408b1" />
 
 ---
 
-### HU-05 - Filtrar por municipio
+### HU-05 - Filter by Municipality
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-05 |
-| **Rol** | Usuario |
-| **Responsable** | Camilo Marín Zapata |
-| **Prioridad** | Media |
+| **Role** | User |
+| **Assignee** | Camilo Marín Zapata |
+| **Priority** | Medium |
 
-**Historia:**
-> Como turista quiero filtrar los lugares y actividades por municipio para encontrar opciones específicas dentro de Risaralda.
+**Story:**
+> As a tourist, I want to filter locations and activities by municipality to find specific options within Risaralda.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está en la sección de búsqueda o exploración,
-- **Cuando** selecciona un municipio del listado disponible,
-- **Entonces** el sistema muestra únicamente los resultados correspondientes a ese municipio.
+- **Given** that the user is in the search or browsing section,
+- **When** they select a municipality from the available list,
+- **Then** the system displays only results corresponding to that municipality.
 
-**Criterios adicionales:**
-- El filtro aplica tanto para lugares como para hospedajes y actividades.
-- El usuario puede limpiar el filtro para volver al listado completo.
-- Los 14 municipios de Risaralda están disponibles como opciones de filtro.
+**Additional Criteria:**
+- The filter applies to locations, accommodations, and activities.
+- The user can clear the filter to return to the full listing.
+- All 14 municipalities of Risaralda are available as filter options.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-06 - Ver detalle de lugar u hospedaje
+### HU-06 - View Location or Accommodation Detail
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-06 |
-| **Rol** | Usuario |
-| **Responsable** | Camilo Marín Zapata |
-| **Prioridad** | Alta |
+| **Role** | User |
+| **Assignee** | Camilo Marín Zapata |
+| **Priority** | High |
 
-**Historia:**
-> Como turista quiero ver información detallada de cada lugar u hospedaje para tomar mejores decisiones.
+**Story:**
+> As a tourist, I want to view detailed information about each location or accommodation to make better decisions.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario selecciona un lugar u hospedaje del listado,
-- **Cuando** accede a su página de detalle,
-- **Entonces** visualiza la información completa: nombre, descripción, municipio, imágenes y reseñas.
+- **Given** that the user selects a location or accommodation from the listing,
+- **When** they navigate to its detail page,
+- **Then** they see complete information: name, description, municipality, images, and reviews.
 
-**Criterios adicionales:**
-- La página de detalle incluye las reseñas de otros usuarios.
-- El usuario autenticado puede agregar el lugar a favoritos desde esta vista.
+**Additional Criteria:**
+- The detail page includes reviews from other users.
+- Authenticated users can add the location to their favorites from this view.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-07 - Ver y editar perfil
+### HU-07 - View and Edit Profile
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-07 |
-| **Rol** | Usuario |
-| **Responsable** | Camilo Marín Zapata |
-| **Prioridad** | Media |
+| **Role** | User |
+| **Assignee** | Camilo Marín Zapata |
+| **Priority** | Medium |
 
-**Historia:**
-> Como turista quiero ver y editar mi perfil para mantener mi información personal actualizada.
+**Story:**
+> As a tourist, I want to view and edit my profile to keep my personal information up to date.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el usuario está autenticado en el sistema,
-- **Cuando** accede a la sección de su perfil,
-- **Entonces** puede ver y editar su información personal.
+- **Given** that the user is authenticated in the system,
+- **When** they navigate to their profile section,
+- **Then** they can view and edit their personal information.
 
-**Criterios adicionales:**
-- El usuario puede actualizar su nombre y foto de perfil.
-- Los cambios se reflejan de inmediato en la plataforma.
-- Solo el propio usuario puede editar su perfil.
+**Additional Criteria:**
+- The user can update their name and profile picture.
+- Changes are immediately reflected on the platform.
+- Only the user themselves can edit their own profile.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
 ## Alejandro Bravo
 
-> Responsable del panel administrativo completo: autenticación, gestión de usuarios, lugares, hospedajes y contenido general.
+> Responsible for the full administrative panel: authentication, user management, locations, accommodations, and general content.
 
 ---
 
-### HU-12 - Inicio de sesión administrador
+### HU-12 - Administrator Login
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-12 |
-| **Rol** | Administrador |
-| **Responsable** | Alejandro Bravo |
-| **Prioridad** | Alta |
+| **Role** | Administrator |
+| **Assignee** | Alejandro Bravo |
+| **Priority** | High |
 
-**Historia:**
-> Como administrador quiero iniciar sesión para gestionar la plataforma de forma segura.
+**Story:**
+> As an administrator, I want to log in to manage the platform securely.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el administrador tiene credenciales registradas,
-- **Cuando** ingresa su correo y contraseña correctamente,
-- **Entonces** accede al panel de administración del sistema.
+- **Given** that the administrator has registered credentials,
+- **When** they correctly enter their email and password,
+- **Then** they gain access to the system's administration panel.
 
-**Criterios adicionales:**
-- Si las credenciales son incorrectas, el sistema muestra un mensaje de error.
-- El acceso al panel administrativo está restringido únicamente al rol administrador.
+**Additional Criteria:**
+- If the credentials are incorrect, the system displays an error message.
+- Access to the administration panel is restricted exclusively to the administrator role.
 
 **Mockup:**
 
-> 📌 _Adjuntar imagen del mockup correspondiente a esta historia._
+> 📌 _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-13 - Gestión de usuarios
+### HU-13 - User Management
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-13 |
-| **Rol** | Administrador |
-| **Responsable** | Alejandro Bravo |
-| **Prioridad** | Alta |
+| **Role** | Administrator |
+| **Assignee** | Alejandro Bravo |
+| **Priority** | High |
 
-**Historia:**
-> Como administrador quiero administrar los usuarios del sistema para controlar el acceso a la plataforma.
+**Story:**
+> As an administrator, I want to manage system users to control access to the platform.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el administrador accede al módulo de usuarios,
-- **Cuando** gestiona los registros,
-- **Entonces** puede crear, editar o eliminar usuarios del sistema.
+- **Given** that the administrator accesses the users module,
+- **When** they manage records,
+- **Then** they can create, edit, or delete users in the system.
 
-**Criterios adicionales:**
-- El administrador puede ver el listado completo de usuarios registrados.
-- Puede cambiar el rol de un usuario si es necesario.
-- La eliminación de un usuario requiere confirmación previa.
+**Additional Criteria:**
+- The administrator can view the full list of registered users.
+- They can change a user's role if necessary.
+- Deleting a user requires prior confirmation.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-14 - Registrar lugares ecoturísticos
+### HU-14 - Register Ecotourism Locations
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-14 |
-| **Rol** | Administrador |
-| **Responsable** | Alejandro Bravo |
-| **Prioridad** | Alta |
+| **Role** | Administrator |
+| **Assignee** | Alejandro Bravo |
+| **Priority** | High |
 
-**Historia:**
-> Como administrador quiero registrar nuevos lugares ecoturísticos para ampliar la oferta turística de la plataforma.
+**Story:**
+> As an administrator, I want to register new ecotourism locations to expand the platform's tourism catalog.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el administrador está en el panel de gestión,
-- **Cuando** completa el formulario de registro de un nuevo lugar,
-- **Entonces** el sistema guarda la información y el lugar queda disponible en la plataforma.
+- **Given** that the administrator is in the management panel,
+- **When** they complete the registration form for a new location,
+- **Then** the system saves the information and the location becomes available on the platform.
 
-**Criterios adicionales:**
-- El formulario incluye: nombre, descripción, municipio e imágenes.
-- Los campos obligatorios son validados antes de guardar.
+**Additional Criteria:**
+- The form includes: name, description, municipality, and images.
+- Required fields are validated before saving.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-15 - Editar/eliminar lugares ecoturísticos
+### HU-15 - Edit/Delete Ecotourism Locations
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-15 |
-| **Rol** | Administrador |
-| **Responsable** | Alejandro Bravo |
-| **Prioridad** | Alta |
+| **Role** | Administrator |
+| **Assignee** | Alejandro Bravo |
+| **Priority** | High |
 
-**Historia:**
-> Como administrador quiero editar o eliminar lugares ecoturísticos para mantener la información actualizada.
+**Story:**
+> As an administrator, I want to edit or delete ecotourism locations to keep information up to date.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que existen lugares registrados en el sistema,
-- **Cuando** el administrador edita o elimina uno,
-- **Entonces** el sistema actualiza o elimina la información correctamente.
+- **Given** that locations are registered in the system,
+- **When** the administrator edits or deletes one,
+- **Then** the system updates or removes the information correctly.
 
-**Criterios adicionales:**
-- La eliminación de un lugar requiere confirmación previa.
-- Los cambios editados se reflejan de inmediato en la plataforma.
+**Additional Criteria:**
+- Deleting a location requires prior confirmation.
+- Edited changes are immediately reflected on the platform.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-16 - Gestión de hospedajes
+### HU-16 - Accommodation Management
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-16 |
-| **Rol** | Administrador |
-| **Responsable** | Alejandro Bravo |
-| **Prioridad** | Alta |
+| **Role** | Administrator |
+| **Assignee** | Alejandro Bravo |
+| **Priority** | High |
 
-**Historia:**
-> Como administrador quiero registrar, editar y eliminar hospedajes ecoturísticos para ofrecer información confiable a los usuarios.
+**Story:**
+> As an administrator, I want to register, edit, and delete ecotourism accommodations to provide reliable information to users.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el administrador accede a la sección de hospedajes,
-- **Cuando** gestiona los registros (crear, editar o eliminar),
-- **Entonces** el sistema actualiza los datos correctamente y los refleja en la plataforma.
+- **Given** that the administrator accesses the accommodations section,
+- **When** they manage records (create, edit, or delete),
+- **Then** the system correctly updates the data and reflects the changes on the platform.
 
-**Criterios adicionales:**
-- El administrador puede subir imágenes representativas de cada hospedaje.
-- Los campos obligatorios son validados antes de guardar cualquier cambio.
+**Additional Criteria:**
+- The administrator can upload representative images for each accommodation.
+- Required fields are validated before saving any changes.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
 
 ---
 
-### HU-17 - Administración general del contenido
+### HU-17 - General Content Administration
 
-| Campo | Detalle |
-|-------|---------|
+| Field | Detail |
+|-------|--------|
 | **ID** | HU-17 |
-| **Rol** | Administrador |
-| **Responsable** | Alejandro Bravo |
-| **Prioridad** | Alta |
+| **Role** | Administrator |
+| **Assignee** | Alejandro Bravo |
+| **Priority** | High |
 
-**Historia:**
-> Como administrador quiero administrar todo el contenido del sistema para mantener la plataforma organizada y actualizada.
+**Story:**
+> As an administrator, I want to manage all system content to keep the platform organized and current.
 
-**Criterios de aceptación:**
+**Acceptance Criteria:**
 
-- **Dado** que el administrador accede al panel del sistema,
-- **Cuando** gestiona el contenido general (lugares, hospedajes, usuarios),
-- **Entonces** la información se mantiene actualizada y correctamente organizada en la plataforma.
+- **Given** that the administrator accesses the system panel,
+- **When** they manage general content (locations, accommodations, users),
+- **Then** the information remains up to date and correctly organized on the platform.
 
-**Criterios adicionales:**
-- El administrador tiene acceso a todos los módulos del sistema desde el panel principal.
-- Cualquier cambio realizado se refleja de inmediato para los usuarios de la plataforma.
+**Additional Criteria:**
+- The administrator has access to all system modules from the main panel.
+- Any changes made are immediately reflected for platform users.
 
 **Mockup:**
 
-> _Adjuntar imagen del mockup correspondiente a esta historia._
+> _Attach the corresponding mockup image for this story._
+
+---
