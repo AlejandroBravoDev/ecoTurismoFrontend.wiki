@@ -1,11 +1,12 @@
-## Seguridad
 
-### Autenticación y control de acceso
+## Security
 
-El frontend gestiona la autenticación almacenando el token entregado por el backend y protegiéndolo en cada solicitud:
+### Authentication and Access Control
+
+The frontend manages authentication by storing the token issued by the backend and attaching it to every request:
 
 ```javascript
-// Interceptor de Axios — agrega el token en cada solicitud
+// Axios interceptor — attaches the token to every request
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
   if (token) config.headers.Authorization = `Bearer ${token}`;
@@ -13,26 +14,26 @@ api.interceptors.request.use((config) => {
 });
 ```
 
-### Protección de rutas
+### Route Protection
 
-Las rutas privadas están protegidas en el frontend. Si el usuario no está autenticado, es redirigido al login:
+Private routes are protected in the frontend. If the user is not authenticated, they are redirected to the login page:
 
 ```jsx
-// Componente de ruta protegida
+// Protected route component
 const PrivateRoute = ({ children }) => {
   const token = localStorage.getItem('token');
   return token ? children : <Navigate to="/login" />;
 };
 
-// Uso en App.jsx
+// Usage in App.jsx
 <Route path="/favoritos" element={<PrivateRoute><Favoritos /></PrivateRoute>} />
 <Route path="/admin" element={<PrivateRoute><Admin /></PrivateRoute>} />
 ```
 
-### Buenas prácticas implementadas
+### Implemented Best Practices
 
-- El token de autenticación se almacena de forma segura y se incluye automáticamente en todas las solicitudes.
-- Las rutas administrativas del frontend solo son accesibles para usuarios con rol administrador.
-- Las variables de entorno (`VITE_API_URL`) mantienen la URL de la API fuera del código fuente.
+- The authentication token is stored securely and automatically included in all requests.
+- Administrative frontend routes are only accessible to users with the administrator role.
+- Environment variables (`VITE_API_URL`) keep the API URL out of the source code.
 
 ---
