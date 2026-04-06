@@ -1,29 +1,31 @@
-## Monitoreo y métricas
+## Monitoring and Metrics
 
-### Monitoreo del sistema
+### System Monitoring
 
-Se realizó monitoreo básico del comportamiento del frontend durante el desarrollo y pruebas:
+Basic monitoring of frontend behavior was performed during development and testing:
 
-- Verificación de la correcta renderización de componentes en el navegador.
-- Revisión de errores en la consola del navegador (DevTools).
-- Validación de las llamadas a la API desde la pestaña Network de DevTools.
-- Verificación del funcionamiento completo en el entorno de producción.
+- Verification of correct component rendering in the browser.
+- Review of errors in the browser console (DevTools).
+- Validation of API calls from the DevTools Network tab.
+- Full functionality verification in the production environment.
 
-### Métricas evaluadas
+### Evaluated Metrics
 
-| Métrica | Descripción |
-|---------|-------------|
-| Disponibilidad | La interfaz carga correctamente desde el navegador. |
-| Correctitud visual | Los componentes se renderizan como se espera. |
-| Comunicación con la API | Las solicitudes al backend responden correctamente. |
-| Navegación | El enrutamiento entre páginas funciona sin errores. |
+| Metric | Description |
+|--------|-------------|
+| Availability | The interface loads correctly from the browser. |
+| Visual Correctness | Components render as expected. |
+| API Communication | Requests to the backend respond correctly. |
+| Navigation | Routing between pages works without errors. |
 
-### Herramientas utilizadas
+### Tools Used
 
-- **Consola del navegador (DevTools)** — revisión de errores en el frontend.
-- **Network (DevTools)** — revisión de solicitudes a la API.
-- **Vite HMR** — recarga en caliente durante el desarrollo.
+- **Browser Console (DevTools)** — frontend error review.
+- **Network (DevTools)** — API request inspection.
+- **Vite HMR** — hot module replacement during development.
 
-### Alcance del monitoreo
+### Monitoring Scope
 
-El monitoreo se realizó de forma básica y manual acorde al alcance académico del proyecto. En un entorno profesional se recomienda implementar herramientas como **Sentry** para seguimiento de errores en producción.
+Monitoring was performed in a basic and manual manner consistent with the academic scope of the project. In a production environment, it is recommended to implement tools such as **Sentry** for error tracking in production.
+
+---
