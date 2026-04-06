@@ -2,34 +2,32 @@
 
 ### EcoTurismoRisaralda — Frontend
 
-Este repositorio contiene el **frontend** de la plataforma EcoTurismoRisaralda, desarrollado con **React + Vite**. Se encarga de la interfaz visual con la que interactúan los usuarios, consumiendo la API REST del backend para mostrar y gestionar la información ecoturística del departamento de Risaralda, Colombia.
+This repository contains the **frontend** of the EcoTurismoRisaralda platform, built with **React + Vite**. It is responsible for the visual interface with which users interact, consuming the backend REST API to display and manage ecotourism data for the department of Risaralda, Colombia.
 
-El proyecto es de carácter **formativo académico**.
+This project is **academic in nature**.
 
-> Repositorio backend: `[https://github.com/AlejandroBravoDev/ecoTurismoBackend.git]`
+> Backend repository: `[https://github.com/AlejandroBravoDev/ecoTurismoBackend.git]`
 
 ---
 
-### Usuarios del sistema
+### System Users
 
-| Rol | Descripción |
-|-----|-------------|
-| **Turista / Usuario** | Explora lugares, hospedajes, deja reseñas, guarda favoritos y usa el mapa interactivo. |
-| **Administrador** | Accede al panel de gestión para administrar el contenido del sistema. |
+| Role | Description |
+|------|-------------|
+| **Tourist / User** | Browses locations, accommodations, leaves reviews, saves favorites, and uses the interactive map. |
+| **Administrator** | Accesses the management panel to administer system content. |
 
-### Autenticación
+### Authentication
 
-El frontend maneja sesiones mediante tokens entregados por el backend:
+The frontend handles sessions using tokens issued by the backend:
 
-- **Administrador** — accede al panel de gestión tras autenticarse.
-- **Usuario (Turista)** — accede a funcionalidades de interacción tras iniciar sesión.
-- **No autenticado** — puede navegar y consultar el contenido público.
+- **Administrator** — accesses the management panel after successful authentication.
+- **User (Tourist)** — accesses interactive features after logging in.
+- **Unauthenticated** — can browse and view public content.
 
-### Repositorios
+### Repositories
 
-| Componente | Repositorio |
-|------------|-------------|
-| Frontend (este repositorio) | `[https://github.com/AlejandroBravoDev/ecoTurismoFrontend.git]` |
+| Component | Repository |
+|-----------|------------|
+| Frontend (this repository) | `[https://github.com/AlejandroBravoDev/ecoTurismoFrontend.git]` |
 | Backend | `[https://github.com/AlejandroBravoDev/ecoTurismoBackend.git]` |
-
----
