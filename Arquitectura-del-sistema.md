@@ -1,49 +1,48 @@
+## System Architecture
 
-## Arquitectura del sistema
+### Architectural Style
 
-### Estilo arquitectónico
+The frontend follows a **reusable component** architecture inherent to React. The application is a **SPA (Single Page Application)**: all navigation occurs client-side without full page reloads, and data is fetched dynamically from the backend API.
 
-El frontend sigue una arquitectura de **componentes reutilizables** propia de React. La aplicación es una **SPA (Single Page Application)**: toda la navegación ocurre en el cliente sin recargar la página, y los datos se obtienen dinámicamente desde la API del backend.
-
-### Estructura del proyecto
+### Project Structure
 
 ```
 src/
-├── assets/          # Imágenes, íconos y recursos estáticos
-├── components/      # Componentes reutilizables de la interfaz
-├── hooks/           # Custom hooks de React (lógica reutilizable)
-├── pages/           # Páginas principales de la aplicación
-├── services/        # Módulos de conexión con la API del backend
-├── utils/           # Funciones utilitarias
-├── App.css          # Estilos globales de la aplicación
-├── App.jsx          # Componente raíz y definición de rutas
-├── index.css        # Estilos base
-└── main.jsx         # Punto de entrada de la aplicación
+├── assets/          # Images, icons, and static resources
+├── components/      # Reusable UI components
+├── hooks/           # Custom React hooks (reusable logic)
+├── pages/           # Main application pages
+├── services/        # Backend API integration modules
+├── utils/           # Utility functions
+├── App.css          # Global application styles
+├── App.jsx          # Root component and route definitions
+├── index.css        # Base styles
+└── main.jsx         # Application entry point
 ```
 
-### Componentes principales
+### Main Components
 
 #### `pages/`
-Contiene las páginas de la aplicación, cada una asociada a una ruta:
+Contains the application's pages, each associated with a route:
 
-| Página | Descripción |
-|--------|-------------|
-| `Home` | Página de inicio de la plataforma |
-| `Lugares` | Listado de lugares ecoturísticos |
-| `Hospedajes` | Listado de hospedajes ecoturísticos |
-| `Detalle` | Detalle de un lugar u hospedaje |
-| `Mapa` | Mapa interactivo con marcadores |
-| `Favoritos` | Lugares guardados por el usuario |
-| `Login` | Inicio de sesión |
-| `Register` | Registro de nuevo usuario |
-| `Perfil` | Ver y editar perfil de usuario |
-| `Admin` | Panel de administración |
+| Page | Description |
+|------|-------------|
+| `Home` | Platform landing page |
+| `Lugares` | Ecotourism locations listing |
+| `Hospedajes` | Ecotourism accommodations listing |
+| `Detalle` | Detail view for a location or accommodation |
+| `Mapa` | Interactive map with markers |
+| `Favoritos` | Locations saved by the user |
+| `Login` | User login |
+| `Register` | New user registration |
+| `Perfil` | View and edit user profile |
+| `Admin` | Administration panel |
 
 #### `services/`
-Módulos que centralizan las llamadas a la API:
+Modules that centralize API calls:
 
 ```javascript
-// services/api.js — configuración base de Axios
+// services/api.js — base Axios configuration
 import axios from 'axios';
 
 const api = axios.create({
@@ -53,7 +52,7 @@ const api = axios.create({
   },
 });
 
-// Interceptor para agregar el token automáticamente
+// Interceptor to automatically attach the auth token
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem('token');
   if (token) config.headers.Authorization = `Bearer ${token}`;
@@ -64,46 +63,48 @@ export default api;
 ```
 
 #### `hooks/`
-Custom hooks para lógica reutilizable:
+Custom hooks for reusable logic:
 
-- `useAuth` — manejo del estado de autenticación del usuario.
-- `useFavoritos` — lógica de agregar y quitar favoritos.
-- `useLugares` — carga y filtrado de lugares.
+- `useAuth` — manages user authentication state.
+- `useFavoritos` — handles adding and removing favorites.
+- `useLugares` — handles fetching and filtering of locations.
 
-### Tecnologías utilizadas
+### Technologies Used
 
-| Tecnología | Uso |
-|-----------|-----|
-| React | Librería principal de interfaz |
-| Vite | Herramienta de desarrollo y build |
-| React Router | Navegación entre páginas (SPA) |
-| Axios | Consumo de la API REST |
-| JavaScript (ES6+) | Lenguaje principal |
-| CSS | Estilos de la interfaz |
-| Node.js / npm | Gestión de dependencias |
+| Technology | Purpose |
+|-----------|---------|
+| React | Primary UI library |
+| Vite | Development toolchain and bundler |
+| React Router | SPA page navigation and routing |
+| Axios | REST API consumption |
+| JavaScript (ES6+) | Primary programming language |
+| CSS | Interface styling |
+| Node.js / npm | Dependency management |
 
-### Diagramas del sistema
+### System Diagrams
 
-### Diagrama de arquitectura del sistema
+### System Architecture Diagram
 
-El diagrama de arquitectura del sistema muestra la estructura general de la plataforma EcoTurismoRisaralda, evidenciando la comunicación entre el frontend desarrollado en React, el backend basado en una API REST y la base de datos relacional.
+The system architecture diagram illustrates the overall structure of the EcoTurismoRisaralda platform, showing the communication between the React frontend, the REST API backend, and the relational database.
 
-<img width="512" height="603" alt="Diagrama de Arquitectura del Sistema" src="https://github.com/user-attachments/assets/391fa364-36f8-4f5a-b491-0a4f3a0ff942" />
+<img width="512" height="603" alt="System Architecture Diagram" src="https://github.com/user-attachments/assets/391fa364-36f8-4f5a-b491-0a4f3a0ff942" />
 
-### Diagrama de clases
+### Class Diagram
 
-El diagrama de clases representa la estructura lógica del sistema EcoTurismoRisaralda, mostrando las clases principales, sus atributos, métodos básicos y las relaciones existentes entre ellas.
+The class diagram represents the logical structure of the EcoTurismoRisaralda system, showing the main classes, their attributes, basic methods, and the relationships between them.
 
 ![WhatsApp Image 2026-02-17 at 10 41 41 AM](https://github.com/user-attachments/assets/e7197503-9d2f-4e72-b070-8ca2c282ab9d)
 
-### Diagrama de despliegue
+### Deployment Diagram
 
-El diagrama de despliegue muestra la distribución física de la plataforma EcoTurismoRisaralda, indicando cómo los usuarios acceden al sistema a través de un navegador web, la ejecución del frontend y backend en un servidor de aplicaciones y la conexión con el servidor de base de datos.
+The deployment diagram shows the physical distribution of the EcoTurismoRisaralda platform, indicating how users access the system through a web browser, the execution of the frontend and backend on an application server, and the connection to the database server.
 
-<img width="842" height="281" alt="Diagrama de Despliegue" src="https://github.com/user-attachments/assets/928d2593-d109-4fa6-bb7b-9fed926590d2" />
+<img width="842" height="281" alt="Deployment Diagram" src="https://github.com/user-attachments/assets/928d2593-d109-4fa6-bb7b-9fed926590d2" />
 
-### Diagrama de secuencia
+### Sequence Diagram
 
-El diagrama de secuencia representa el flujo de interacción entre el usuario, el frontend, el backend y la base de datos durante la consulta de información en la plataforma EcoTurismoRisaralda.
+The sequence diagram represents the interaction flow between the user, the frontend, the backend, and the database during an information query on the EcoTurismoRisaralda platform.
 
-<img width="837" height="425" alt="Diagrama de Secuencia" src="https://github.com/user-attachments/assets/0366d705-a6c3-4670-a6f4-0cb7a34b04d5" />
+<img width="837" height="425" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/0366d705-a6c3-4670-a6f4-0cb7a34b04d5" />
+
+---
