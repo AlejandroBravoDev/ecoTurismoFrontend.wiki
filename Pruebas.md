@@ -1,43 +1,43 @@
-## Pruebas
+## Testing
 
-### Tipos de pruebas realizadas
+### Types of Tests Performed
 
-#### Pruebas funcionales
+#### Functional Tests
 
-Se verificó que cada pantalla y flujo del frontend cumpliera con los criterios de aceptación definidos:
+Each screen and frontend workflow was verified against the defined acceptance criteria:
 
-- Registro e inicio de sesión de usuarios.
-- Navegación entre secciones (lugares, hospedajes, detalle).
-- Filtrado por municipio.
-- Publicación y visualización de reseñas.
-- Agregar y quitar favoritos.
-- Visualización del mapa interactivo.
-- Panel de administración (CRUD).
+- User registration and login.
+- Navigation between sections (locations, accommodations, detail).
+- Filtering by municipality.
+- Publishing and displaying reviews.
+- Adding and removing favorites.
+- Interactive map rendering.
+- Administration panel (CRUD).
 
-#### Pruebas manuales
+#### Manual Tests
 
-Las pruebas se ejecutaron manualmente desde el navegador, simulando el flujo real de uso de cada tipo de usuario.
+Tests were executed manually from the browser, simulating the real usage flow for each type of user.
 
-### Casos de prueba
+### Test Cases
 
-| ID | Funcionalidad | Resultado esperado | Resultado |
-|----|---------------|--------------------|-----------|
-| CP-01 | Registro de usuario | Cuenta creada, redirige al inicio | Correcto |
-| CP-02 | Inicio de sesión | Acceso al sistema | Correcto |
-| CP-03 | Login con credenciales incorrectas | Mensaje de error visible | Correcto |
-| CP-04 | Listado de lugares | Tarjetas de lugares visibles | Correcto |
-| CP-05 | Filtrar por municipio | Solo resultados del municipio | Correcto |
-| CP-06 | Ver detalle de lugar | Información completa visible | Correcto |
-| CP-07 | Publicar reseña | Comentario visible en el lugar | Correcto |
-| CP-08 | Agregar a favoritos | Lugar en sección favoritos | Correcto |
-| CP-09 | Mapa interactivo | Marcadores visibles en Risaralda | Correcto |
-| CP-10 | Cerrar sesión | Sesión finalizada, redirige al inicio | Correcto |
-| CP-11 | Ruta protegida sin sesión | Redirige al login | Correcto |
+| ID | Feature | Expected Result | Outcome |
+|----|---------|-----------------|---------|
+| CP-01 | User registration | Account created, redirected to home | Pass |
+| CP-02 | Login | System access granted | Pass |
+| CP-03 | Login with incorrect credentials | Error message displayed | Pass |
+| CP-04 | Locations listing | Location cards visible | Pass |
+| CP-05 | Filter by municipality | Only results from the selected municipality | Pass |
+| CP-06 | View location detail | Complete information visible | Pass |
+| CP-07 | Post a review | Comment visible on the location page | Pass |
+| CP-08 | Add to favorites | Location appears in favorites section | Pass |
+| CP-09 | Interactive map | Markers visible on the Risaralda map | Pass |
+| CP-10 | Logout | Session terminated, redirected to home | Pass |
+| CP-11 | Protected route without session | Redirected to login | Pass |
 
-### Resultados generales
+### General Results
 
-- Todos los flujos principales funcionaron correctamente en el navegador.
-- Se identificaron y corrigieron errores durante el desarrollo antes de la entrega final.
-- La interfaz cumple con los criterios de aceptación definidos en las historias de usuario.
+- All main workflows functioned correctly in the browser.
+- Errors identified during development were resolved before the final release.
+- The interface meets the acceptance criteria defined in the user stories.
 
 ---
