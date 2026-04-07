@@ -106,5 +106,4 @@ The deployment diagram shows the physical distribution of the EcoTurismoRisarald
 The sequence diagram represents the interaction flow between the user, the frontend, the backend, and the database during an information query on the EcoTurismoRisaralda platform.
 
 <img width="1116" height="485" alt="image" src="https://github.com/user-attachments/assets/02f7390f-4f43-46aa-a468-2febfb15fcd5" />
-<img width="1116" height="485" alt="image" src="https://github.com/user-attachments/assets/02f7390f-4f43-46aa-a468-2febfb15fcd5" />
 
